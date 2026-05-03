@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>BIO-LUME SNAKE - Pro Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div id="ui-layer">
+            <div id="menu">
+                <h1 id="title">BIO-LUME</h1>
+                <p id="message">Siap Berenang?</p>
+                <button id="startBtn">START GAME</button>
+            </div>
+        </div>
+        <div class="stats">
+            <span>ENERGY: <span id="score">0</span></span>
+            <span>STATUS: <span id="status">IDLE</span></span>
+        </div>
+        <canvas id="gameCanvas" width="450" height="450"></canvas>
+        <div class="hints">Tekan <b>P</b> untuk Pause | Gunakan Panah untuk Bergerak</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
